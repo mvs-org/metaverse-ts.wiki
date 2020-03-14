@@ -14,7 +14,7 @@
 
 ### HD Wallet
 
-The library provides a HDWallet class. You can see the examples folder for browser as well as nodejs examples. For details please read the [wallet documentation](../HD-Wallet).
+The library provides a HDWallet class. You can see the examples folder for browser as well as nodejs examples. For details please read the [wallet documentation](./HD-Wallet).
 
 ## Attachments
 
